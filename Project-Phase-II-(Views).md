@@ -1,4 +1,4 @@
-First phase of your web2py based project includes these steps:
+Second phase of your web2py based project includes these steps:
 
 * Choose a CSS template which fits your site's theme and adapt it to web2py templating system. Split your main template file into different parts (i.e. header, sidebar etc.) for easier maintenance.
 
