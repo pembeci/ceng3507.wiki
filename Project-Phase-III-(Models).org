@@ -1,9 +1,44 @@
 ** /UNDER CONSTRUCTION/
 
-This is the final phase of your project. Submission and demo details will be announced later. You can work through the table given below as a checklist to see if you have implemented enough details for the grade you aim for. Basically, the core part is worth 70 points and to complete it you need to adapt what we developed during our classes to your own template and items. Then, you can implement further details to get a full grade of 100.
+This is the final phase of your project. Submission rules, demo details and example demo questions will be announced later. You can work through the table given below as a checklist to see if you have implemented enough details for the grade you aim for. Basically, the core part is worth 70 points and to complete it you need to adapt what we developed during our classes to your own template and items. Then, you can implement further details to get a full grade of 100.
 
 The suggested steps to implement your project is as follows:
 
 - Prepare your views first if they are not already completed in the previous phase. Just fill them with some dummy content. Don't spend too much time to customize your template at this point. Whenever you completed the core requirements, you can come back and work on the design.
 
-- Create your models. Design your tables carefully so you don't need to change them after you entered some data. Changing field types can cause problems as we experienced in class. Use web2py shell to test your db and queries.  
+- Create your models. Design your tables carefully so you don't need to change them after you entered some data. Changing field types can cause problems as we experienced in class. Use web2py shell to test your db and queries. You can even insert data into your tables to test constraints by using shell and your custom modules.
+
+- Fill your dynamic pages by defining the controller functions. In most cases, these functions will just prepare the page data by querying the database and pass them to the views. 
+
+- Adapt user management and forms of the core requirements to your site. Test them.
+
+- Implement additional features and other site-specific things you need.
+
+You should create a page under 'default/report' and in this page explain what you have done. Report page wil refer to this page at the following  explanations. 
+
+** Core requirements (70 points)
+
+|Requirement|Definition|Notes|
+|---+---+-----|
+|Adapt a template|Part of previous phase. |You may change the template you submitted before if you want.|
+|||
+|||
+|||
+|||
+|||
+|||
+|||
+
+** Additional features 
+
+|Requirement|Definition|Notes|
+|---+---+-----|
+|Customization of template (5-12pts)|If you produced a good and clean looking site with your own efforts (i.e changing the HTML and CSS of your template) or you designed your own template via Bootstrap or similar libraries you will be awarded extra points. You may also adapt features (i.e. =response.flash= messages) from web2py's layout view or add some javascript functionality if you can.|Keep your original template under your =static= directory and give a link to it on your report page so I can evaluate how much effort you spent. You can also list the challenging changes you made on your report page|
+|||
+|||
+|||
+|||
+|||
+|||
+|||
+|||
