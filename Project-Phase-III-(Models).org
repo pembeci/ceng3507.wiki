@@ -4,7 +4,7 @@ This is the final phase of your project. Submission rules, demo details and exam
 
 *** Submission
 
-From the site admin interface clean your project files (i.e. sessions, cache, errors) and then pack your application as a .w2p zipped file. Bring this file to your demo. If you used a DB engine other than sqlite than dump your whole database and bring it also. You may present your project on your laptop but I'll still need these files for further inspection.
+From the site admin interface clean your project files (i.e. sessions, cache, errors) and then pack your application as a .w2p zipped file. Bring this file to your demo copied in an USB stick. If you used a DB engine other than sqlite than dump your whole database and bring it also. You may present your project on your laptop but I'll still need these files for further inspection.
 
 *** Project demos
 
