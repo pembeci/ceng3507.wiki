@@ -12,7 +12,7 @@ Become prepared for questions like these:
 
 - HTML/CSS: I may ask you to make some trivial changes to the pages involving HTML and CSS. This will require knowing your way around web2py files and directory structure.
 - Models: I may ask you DB related questions like: where did you define this property to be an integer, how can you add a field to this item, explain which queries you used in this page, modify the queries in this way etc.
-- Forms: I may ask you where and how you defined a validation, how you can add an additional validation (i.e. make tis field required), how you can change a label in a form, if you add a column to a table, how you can reflect that in a form and similar ones.
+- Forms: I may ask you where and how you defined a validation, how you can add an additional validation (i.e. make this field required), how you can change a label in a form, if you add a column to a table, how you can reflect that in a form and similar ones.
 
 *** Suggested Steps
 
