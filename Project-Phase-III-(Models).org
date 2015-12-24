@@ -2,6 +2,18 @@
 
 This is the final phase of your project. Submission rules, demo details and example demo questions will be announced later. You can work through the table given below as a checklist to see if you have implemented enough details for the grade you aim for. Basically, the core part is worth 70 points and to complete it you need to adapt what we developed during our classes to your own template and items. Then, you can implement further details to get a full grade of 100. *Ask your technical or other questions using [[https://github.com/pembeci/ceng3507/issues][Issues]] so everyone can benefit.*
 
+*** Submission
+
+From the site admin interface clean your project files (i.e. sessions, cache, errors) and then pack your application as a .w2p zipped file. Bring this file to your demo. If you used a DB engine other than sqlite than dump your whole database and bring it also. You may present your project on your laptop but I'll still need these files for further inspection.
+
+*** Project demos
+
+Become prepared for questions like these:
+
+- HTML/CSS: I may ask you to make some trivial changes to the pages involving HTML and CSS. This will require knowing your way around web2py files and directory structure.
+- Models: I may ask you DB related questions like: where did you define this property to be an integer, how can you add a field to this item, explain which queries you used in this page, modify the queries in this way etc.
+- Forms: I may ask you where and how you defined a validation, how you can add an additional validation (i.e. make tis field required), how you can change a label in a form, if you add a column to a table, how you can reflect that in a form and similar ones.
+
 *** Suggested Steps
 
 The suggested steps to implement your project is as follows:
