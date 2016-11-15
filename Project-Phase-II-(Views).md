@@ -12,4 +12,4 @@ Second phase of your web2py based project includes these steps:
 
 These are the minimal and required steps for this phase. If you want, you can send a more advanced version (i.e more than one item type).
 
-**Submission**: Zip your application directory (only this one, not the whole web2py) and send it to pembeci@gmail.com until 25 Nov midnight. 
+**Submission**: Pack your application directory through web2py's admin panel and send the .w2p zipped file to pembeci@gmail.com until 29 Nov 2016 Tuesday midnight. 
