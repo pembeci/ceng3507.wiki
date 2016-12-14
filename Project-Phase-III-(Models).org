@@ -36,9 +36,9 @@ You should create a page under =default/report= and in this page explain what yo
 |Adapt a template|Part of previous phase. |You may change the template you submitted before if you want.|
 |Define your models by using web2py's DAL.|As described above and in class.|You can use other DB engines like MySQL.|
 |Dynamic pages|Convert your item pages and item listing page from hard-coded datatypes in previous phase to DB|Your item pages should contain all the fileds of your item. At other places (i.e. listing pages, sidebars) you can use the most prominent subset.|
-|User management|Just adapting what we did in class is sufficient.||
+|User management|You should use web2py's Auth module for authentication and authorization. Item creation pages will be only available to logged in users and item update pages will be only available to a specific admin user or the user who created this item.||
 |Using an HTML table|Include at least one, not so simple table at a static or dynamic page.||
-|Forms|Create a page for adding a new main item via a form. Only logged in users should see and use this form.|Make sure your form contains the obvious validators.|
+|Forms|By using web2py's form generating utilities (i.e. SQLFORM, crud) generate insert,update/delete pages for your main item type. |Make sure your form contains the obvious validators and inserts form data into the DB correctly.|
 |Additional DB table|You need to add another DB table which has a relation to your main model (item table). This can be a second item type but doesn't need to be. This will add some functionality to your site. As an example, if your main item type is Book you can add an Author item type (each book has an author). You should then have author pages and each book's page will include a link to its author's page. Another option is relating a comments table or votes table to your items.|You can add sample data to these tables manually via appadmin. Letting the user enter data will give you extra points.|
 
 *** Additional features 
