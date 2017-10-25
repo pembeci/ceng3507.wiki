@@ -2,7 +2,7 @@
 
 If you are going to use our lab machines, you need to install miniconda first in your local account since you don't have root permissions. I suggest using conda on your own computers also to get used to virtual environments. 
 
-* First [install](https://conda.io/docs/user-guide/install/index.html) miniconda.
+* First [install](https://conda.io/docs/user-guide/install/index.html) miniconda. Don't forget to open a new terminal after installing, to be able to use the `conda` command.
 * Create a new environment with latest Python:
   
   `conda create --name first_app python=3.6`
