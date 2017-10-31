@@ -10,6 +10,6 @@ Show category of polls in the index page and also in the poll details page by mo
 
 * If you have time, add a dynamic page which will only list polls for a given category. You may assume that URL will be in the form of: `polls/category/xyz` where `xyz` is some category. You may pull from the database `Question` rows which has this category with a code like this: 
 ```
-    Question.filter(category=q_category)
+    Question.objects.filter(category=q_category)
 ```
 Assuming `q_category` is a variable holding the category in question and `category` is the field name you used in your model definition (i.e. as in above code). If the category specified in the URL doesn't have any related polls in the DB show an appropriate message. Modify your templates such that wherever you are printing a category name, convert them into a link to the related category page.
